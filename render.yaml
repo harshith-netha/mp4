@@ -8,6 +8,6 @@ services:
     healthCheckPath: /health
     envVars:
       - key: ALLOWED_ORIGINS
-        value: https://mp4.niat.tech   # add your Vercel address too, comma-separated
+        value: https://mp4.niat.tech,https://harshith-netha.github.io   # comma-separated frontend origins
       - key: MAX_JOBS
         value: "1"

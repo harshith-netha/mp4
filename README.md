@@ -7,9 +7,9 @@ Paste a link, pick a quality, download. `frontend/` is plain HTML/CSS/JS. `backe
    Or New > Web Service > Docker, with Dockerfile `./backend/Dockerfile` and context `./backend`.
    Set `ALLOWED_ORIGINS` to your site address(es), comma-separated. Copy the service URL when it is live.
 2. **Point the frontend at it.** Edit `frontend/config.js` and put the Render URL in `API_URL`. Commit and push.
-3. **Frontend on Vercel.** Add New > Project > pick this repo. Set Root Directory to `frontend`, Framework Preset to Other. Deploy.
-   (Or upload the three frontend files plus `config.js` to any static host.)
-4. Add the Vercel address to `ALLOWED_ORIGINS` on Render if you use it.
+3. **Frontend on GitHub Pages (or Vercel).** `.github/workflows/pages.yml` deploys `frontend/` automatically (enable **Settings > Pages > Source: GitHub Actions** once on GitHub).
+   For Vercel: Add New > Project > pick this repo. Set Root Directory to `frontend`, Framework Preset to Other. Deploy.
+4. Add your frontend origin (e.g. `https://harshith-netha.github.io` or Vercel URL) to `ALLOWED_ORIGINS` on Render.
 
 ## Run locally
 ```
