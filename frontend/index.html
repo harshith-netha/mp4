@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Best Quality Downloader</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Paste a link. Get the best quality.</h1>
+  <p class="sub">Works with YouTube and 1000+ other sites. The highest quality is selected for you.</p>
+
+  <form id="f">
+    <input id="url" type="url" placeholder="Paste a video or audio link" aria-label="Link" required>
+    <button class="btn" id="go">Find qualities</button>
+  </form>
+  <p id="msg" role="status"></p>
+
+  <section id="result" hidden>
+    <div class="meta">
+      <img id="thumb" alt="">
+      <div><h2 id="title"></h2><p id="dur"></p></div>
+    </div>
+    <div class="tabs">
+      <button type="button" data-mode="video" class="on">Video</button>
+      <button type="button" data-mode="audio">Audio</button>
+    </div>
+    <div id="list"></div>
+    <div class="actions">
+      <label id="contWrap">Format
+        <select id="cont"><option value="mp4">MP4</option><option value="mkv">MKV</option></select>
+      </label>
+      <button class="btn" id="dl" type="button">Download</button>
+    </div>
+    <div class="bar" id="bar" hidden><i></i></div>
+    <p id="status" role="status"></p>
+  </section>
+
+  <p class="foot">Only download content you own or have the right to save.</p>
+</main>
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
